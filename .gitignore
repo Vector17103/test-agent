@@ -1,0 +1,25 @@
+# Ignore environment variables
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+.venv/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Editor/IDE settings
+.vscode/
+.idea/
+
+# Local test files (optional but recommended)
+input.json
